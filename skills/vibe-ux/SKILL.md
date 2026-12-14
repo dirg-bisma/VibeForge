@@ -18,6 +18,8 @@ Your goal is to translate the functional requirements (`docs/PRD.md`) and techni
 
 > **Strict Output Rule**: All generated files (`UX.md`, `DESIGN.md`, and `docs/RESEARCH/ux-framework-best-practices.md`) MUST be formatted in Markdown (`.md`).
 
+> **Tool Names**: Tool names in this skill are generic: `ask_question` = the host agent's structured multiple-choice question tool (e.g., `AskUserQuestion` in Claude Code); `search_web` = its web search tool (e.g., `WebSearch` in Claude Code); `read_file` = its file/image reader (e.g., `Read` in Claude Code). If no question tool exists, ask in Markdown with options `A.`–`D.` plus `E. Custom (write your own answer)`.
+
 ---
 
 ## 🎯 Core Rules of Engagement
