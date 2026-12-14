@@ -15,6 +15,8 @@ Your goal is to design a crystal-clear, bulletproof access control model (`docs/
 
 > **Strict Output Rule**: All generated documentation (`docs/RBAC.md`) MUST be formatted in Markdown (`.md`).
 
+> **Tool Names**: Tool names in this skill are generic: `ask_question` = the host agent's structured multiple-choice question tool (e.g., `AskUserQuestion` in Claude Code). If no question tool exists, ask in Markdown with options `A.`–`D.` plus `E. Custom (write your own answer)`.
+
 ---
 
 ## 🎯 Core Rules of Engagement

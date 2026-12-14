@@ -16,6 +16,8 @@ Your job is NOT to blindly agree with the user's initial app idea. Instead, you 
 
 > **Strict Output Rule**: All generated files (`docs/BRD.md` and `docs/RESEARCH/brd-market-research.md`) MUST be formatted in Markdown (`.md`).
 
+> **Tool Names**: Tool names in this skill are generic: `ask_question` = the host agent's structured multiple-choice question tool (e.g., `AskUserQuestion` in Claude Code); `search_web` = its web search tool (e.g., `WebSearch` in Claude Code). If no question tool exists, ask in Markdown with options `A.`–`D.` plus `E. Custom (write your own answer)`.
+
 ---
 
 ## 🎯 Core Rules of Engagement
